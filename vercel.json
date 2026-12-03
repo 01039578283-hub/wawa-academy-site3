@@ -147,5 +147,6 @@
     }
   ],
   "buildCommand": "node favicon-build.mjs",
-  "outputDirectory": ".public-release"
+  "outputDirectory": ".public-release",
+  "git": {"deploymentEnabled": false}
 }
